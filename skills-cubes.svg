@@ -1,0 +1,475 @@
+<svg width="780" height="722" viewBox="0 0 780 722" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="bgS" cx="50%" cy="0%" r="120%">
+    <stop offset="0%" stop-color="#160404"/>
+    <stop offset="60%" stop-color="#0a0a0d"/>
+    <stop offset="100%" stop-color="#050506"/>
+  </radialGradient>
+  <linearGradient id="pipOn" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ff5555"/>
+    <stop offset="55%" stop-color="#ff1a1a"/>
+    <stop offset="100%" stop-color="#8a0000"/>
+  </linearGradient>
+  <filter id="glowS" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect width="780" height="722" fill="url(#bgS)"/>
+<g filter="url(#glowS)">
+  <text x="25" y="34" fill="#ff2222" font-family="monospace" font-size="18" font-weight="bold" letter-spacing="4">SKILL MATRIX // CUBE PROTOCOL v2.0</text>
+  <line x1="25" y1="46" x2="755" y2="46" stroke="#ff2222" stroke-width="1.5" opacity="0.7">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/>
+  </line>
+</g>
+<g>
+<text x="25" y="83" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">HTML</text>
+<rect x="235" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.12s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.24s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.36s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.48s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.72s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.84s" repeatCount="indefinite"/>
+</rect>
+<rect x="448" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="475" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.96s" repeatCount="indefinite"/>
+</rect>
+<rect x="478" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="505" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.08s" repeatCount="indefinite"/>
+</rect>
+<rect x="508" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="535" y="66" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+</rect>
+<rect x="538" y="69" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="565" y="66" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="83" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">95%</text>
+<line x1="25" y1="96" x2="690" y2="96" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="125" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">CSS</text>
+<rect x="235" y="108" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.35s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="111" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="108" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.47s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="111" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="108" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.59s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="111" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="108" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.71s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="111" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="108" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.83s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="111" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="108" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.95s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="111" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="108" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.07s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="111" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="108" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.19s" repeatCount="indefinite"/>
+</rect>
+<rect x="448" y="111" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="475" y="108" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.31s" repeatCount="indefinite"/>
+</rect>
+<rect x="478" y="111" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="505" y="108" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.43s" repeatCount="indefinite"/>
+</rect>
+<rect x="508" y="111" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="535" y="108" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="108" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="125" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">92%</text>
+<line x1="25" y1="138" x2="690" y2="138" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="167" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">JavaScript</text>
+<rect x="235" y="150" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="153" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="150" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.82s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="153" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="150" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="0.94s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="153" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="150" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.06s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="153" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="150" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.18s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="153" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="150" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.3s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="153" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="150" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.42s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="153" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="150" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.54s" repeatCount="indefinite"/>
+</rect>
+<rect x="448" y="153" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="475" y="150" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.66s" repeatCount="indefinite"/>
+</rect>
+<rect x="478" y="153" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="505" y="150" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.78s" repeatCount="indefinite"/>
+</rect>
+<rect x="508" y="153" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="535" y="150" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="150" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="167" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">90%</text>
+<line x1="25" y1="180" x2="690" y2="180" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="209" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">React</text>
+<rect x="235" y="192" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.05s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="195" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="192" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.17s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="195" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="192" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.29s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="195" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="192" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.41s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="195" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="192" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.53s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="195" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="192" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.65s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="195" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="192" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.77s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="195" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="192" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.89s" repeatCount="indefinite"/>
+</rect>
+<rect x="448" y="195" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="475" y="192" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.01s" repeatCount="indefinite"/>
+</rect>
+<rect x="478" y="195" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="505" y="192" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="192" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="192" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="209" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">85%</text>
+<line x1="25" y1="222" x2="690" y2="222" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="251" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">Node.js</text>
+<rect x="235" y="234" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="237" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="234" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.52s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="237" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="234" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.64s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="237" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="234" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.76s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="237" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="234" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.88s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="237" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="234" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.0s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="237" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="234" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.12s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="237" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="234" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.24s" repeatCount="indefinite"/>
+</rect>
+<rect x="448" y="237" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="475" y="234" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="234" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="234" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="234" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="251" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">80%</text>
+<line x1="25" y1="264" x2="690" y2="264" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="293" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">Express.js</text>
+<rect x="235" y="276" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.75s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="279" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="276" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.87s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="279" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="276" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="1.99s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="279" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="276" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.11s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="279" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="276" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.23s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="279" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="276" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.35s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="279" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="276" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.47s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="279" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="276" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.59s" repeatCount="indefinite"/>
+</rect>
+<rect x="448" y="279" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="475" y="276" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="276" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="276" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="276" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="293" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">78%</text>
+<line x1="25" y1="306" x2="690" y2="306" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="335" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">MongoDB</text>
+<rect x="235" y="318" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.1s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="321" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="318" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.22s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="321" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="318" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.34s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="321" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="318" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.46s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="321" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="318" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.58s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="321" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="318" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.7s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="321" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="318" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.82s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="321" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="318" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.94s" repeatCount="indefinite"/>
+</rect>
+<rect x="448" y="321" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="475" y="318" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="318" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="318" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="318" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="335" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">82%</text>
+<line x1="25" y1="348" x2="690" y2="348" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="377" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">SQL</text>
+<rect x="235" y="360" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.45s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="363" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="360" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.57s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="363" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="360" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.69s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="363" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="360" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.81s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="363" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="360" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.93s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="363" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="360" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.05s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="363" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="360" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.17s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="363" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="360" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="475" y="360" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="360" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="360" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="360" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="377" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">75%</text>
+<line x1="25" y1="390" x2="690" y2="390" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="419" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">Java</text>
+<rect x="235" y="402" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.8s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="405" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="402" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="2.92s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="405" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="402" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.04s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="405" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="402" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.16s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="405" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="402" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.28s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="405" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="402" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.4s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="405" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="402" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.52s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="405" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="402" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="475" y="402" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="402" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="402" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="402" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="419" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">72%</text>
+<line x1="25" y1="432" x2="690" y2="432" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="461" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">Python</text>
+<rect x="235" y="444" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.15s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="447" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="444" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.27s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="447" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="444" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.39s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="447" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="444" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.51s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="447" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="444" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.63s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="447" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="444" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.75s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="447" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="444" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.87s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="447" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="444" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="475" y="444" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="444" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="444" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="444" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="461" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">70%</text>
+<line x1="25" y1="474" x2="690" y2="474" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="503" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">C</text>
+<rect x="235" y="486" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.5s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="489" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="486" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.62s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="489" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="486" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.74s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="489" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="486" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.86s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="489" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="486" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.98s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="489" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="486" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.1s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="489" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="486" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="445" y="486" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="475" y="486" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="486" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="486" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="486" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="503" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">65%</text>
+<line x1="25" y1="516" x2="690" y2="516" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="545" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">C++</text>
+<rect x="235" y="528" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.85s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="531" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="528" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="3.97s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="531" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="528" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.09s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="531" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="528" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.21s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="531" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="528" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.33s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="531" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="528" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.45s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="531" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="528" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="445" y="528" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="475" y="528" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="528" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="528" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="528" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="545" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">68%</text>
+<line x1="25" y1="558" x2="690" y2="558" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="587" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">N8N Automation</text>
+<rect x="235" y="570" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.2s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="573" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="570" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.32s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="573" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="570" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.44s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="573" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="570" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.56s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="573" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="570" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.68s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="573" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="570" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.8s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="573" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="570" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.92s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="573" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="570" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="475" y="570" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="570" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="570" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="570" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="587" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">75%</text>
+<line x1="25" y1="600" x2="690" y2="600" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="629" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">AI / LLM Tools</text>
+<rect x="235" y="612" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.55s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="615" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="612" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.67s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="615" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="612" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.79s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="615" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="612" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.91s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="615" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="612" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.03s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="615" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="612" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.15s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="615" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="612" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.27s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="615" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="612" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.39s" repeatCount="indefinite"/>
+</rect>
+<rect x="448" y="615" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="475" y="612" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="612" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="612" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="612" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="629" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">80%</text>
+<line x1="25" y1="642" x2="690" y2="642" stroke="#1a1a20" stroke-width="1"/>
+</g>
+<g>
+<text x="25" y="671" fill="#e8e8e8" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">Git &amp; DevOps</text>
+<rect x="235" y="654" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="4.9s" repeatCount="indefinite"/>
+</rect>
+<rect x="238" y="657" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="265" y="654" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.02s" repeatCount="indefinite"/>
+</rect>
+<rect x="268" y="657" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="295" y="654" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.14s" repeatCount="indefinite"/>
+</rect>
+<rect x="298" y="657" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="325" y="654" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.26s" repeatCount="indefinite"/>
+</rect>
+<rect x="328" y="657" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="355" y="654" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.38s" repeatCount="indefinite"/>
+</rect>
+<rect x="358" y="657" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="385" y="654" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.5s" repeatCount="indefinite"/>
+</rect>
+<rect x="388" y="657" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="415" y="654" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.62s" repeatCount="indefinite"/>
+</rect>
+<rect x="418" y="657" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="445" y="654" width="22" height="22" rx="3" fill="url(#pipOn)">
+  <animate attributeName="opacity" values="0.25;1;0.25" dur="2.4s" begin="5.74s" repeatCount="indefinite"/>
+</rect>
+<rect x="448" y="657" width="16" height="5" rx="2" fill="#ffc4c4" opacity="0.8"/><rect x="475" y="654" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="505" y="654" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="535" y="654" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/><rect x="565" y="654" width="22" height="22" rx="3" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+<text x="612" y="671" fill="#ff4444" font-family="monospace" font-size="14" font-weight="bold">78%</text>
+<line x1="25" y1="684" x2="690" y2="684" stroke="#1a1a20" stroke-width="1"/>
+</g>
+</svg>
