@@ -10,7 +10,7 @@ Projects section auto-updates via .github/workflows/update-readme.yml
 
 ### <img src="https://readme-typing-svg.demolab.com?font=Orbitron&amp;size=30&amp;duration=2500&amp;pause=600&amp;color=FF2222&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=VEXNARO-X;Full+Stack+Developer;MERN+%7C+Java+%7C+SQL;AI+Tooling+Explorer;Code+is+my+crown" alt="Typing SVG"/>
 
-<img src="cubes.svg" width="700" alt="Animated Cyber Cubes"/>
+<img src="raone-cubes.svg" width="700" alt="Ra.One Assembling Cubes"/>
 
 </div>
 
