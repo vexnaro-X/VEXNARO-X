@@ -1,66 +1,30 @@
 <!-- VEXNARO-X // RAVEN OS -->
  
-<p align="center"><img src="./assets/hero.svg" width="100%" alt="Mechanical raven emerging from darkness. VEXNARO-X, RAVEN OS system online, code beyond limits"></p>
+<p align="center"><img src="./hero.svg" width="100%" alt="Mechanical raven emerging from darkness. VEXNARO-X, RAVEN OS system online, code beyond limits"></p>
  
-<p align="center"><img src="./assets/awakening.gif" width="100%" alt="Mechanical raven head with a pulsing red eye"></p>
+<p align="center"><img src="./awakening.svg" width="100%" alt="Mechanical raven head with a pulsing red eye"></p>
  
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="Red energy divider"></p>
+<p align="center"><img src="./divider.svg" width="100%" alt="Red energy divider"></p>
  
-<p align="center"><img src="./assets/boot.svg" width="100%" alt="Boot sequence ending with RAVEN OS online, operator VEXNARO-X, mission build the future"></p>
- 
- 
-<br>
- 
-<h2><img src="./assets/h-command.svg" width="100%" alt="◈ RAVEN COMMAND CENTER"></h2>
- 
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-<h3>PANEL 01 · OPERATOR</h3>
-<p><b>VEXNARO-X</b><br>
-Full Stack Developer | AI Enthusiast<br>
-Codename: RAVEN</p>
-<img src="https://img.shields.io/badge/IDENTITY-8E0E22?style=for-the-badge&labelColor=07070A&logo=github&logoColor=white" alt="IDENTITY">
-</td>
-<td width="50%" align="center" valign="top">
-<h3>PANEL 02 · CORE SYSTEM</h3>
-<p>⬢ Full Stack Engineering<br>
-⬢ Backend Development<br>
-⬢ Database Systems</p>
-<img src="https://img.shields.io/badge/CORE-8E0E22?style=for-the-badge&labelColor=07070A&logo=nodedotjs&logoColor=white" alt="CORE">
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<h3>PANEL 03 · INTELLIGENCE</h3>
-<p>◉ Generative AI<br>
-◉ AI Application Development<br>
-◉ Agentic AI Exploration</p>
-<img src="https://img.shields.io/badge/AI__LAB-8E0E22?style=for-the-badge&labelColor=07070A&logo=huggingface&logoColor=white" alt="AI_LAB">
-</td>
-<td width="50%" align="center" valign="top">
-<h3>PANEL 04 · AUTOMATION</h3>
-<p>⟳ n8n<br>
-⟳ Workflow Automation<br>
-⟳ API Integration</p>
-<img src="https://img.shields.io/badge/AUTOMATE-8E0E22?style=for-the-badge&labelColor=07070A&logo=n8n&logoColor=white" alt="AUTOMATE">
-</td>
-</tr>
-<tr>
-<td width="100%" align="center" valign="top" colspan="2">
-<h3>PANEL 05 · CURRENT FOCUS</h3>
-<img src="https://img.shields.io/badge/Learning:_ACTIVE-8E0E22?style=for-the-badge&labelColor=07070A" alt="Learning: ACTIVE">
-<img src="https://img.shields.io/badge/Building:_ACTIVE-8E0E22?style=for-the-badge&labelColor=07070A" alt="Building: ACTIVE">
-<img src="https://img.shields.io/badge/Exploring:_ACTIVE-8E0E22?style=for-the-badge&labelColor=07070A" alt="Exploring: ACTIVE">
-<p><sub>Self-declared focus, edited by hand. Not live telemetry.</sub></p>
-</td>
-</tr>
-</table>
+<p align="center"><img src="./boot.svg" width="100%" alt="Boot sequence ending with RAVEN OS online, operator VEXNARO-X, mission build the future"></p>
  
  
 <br>
  
-<h2><img src="./assets/h-arsenal.svg" width="100%" alt="◈ WEAPONIZED TECHNOLOGY ARSENAL"></h2>
+<h2><img src="./h-command.svg" width="100%" alt="◈ RAVEN COMMAND CENTER"></h2>
+<p align="center">
+<img src="./p1.svg" width="49%" alt="Operator">
+<img src="./p2.svg" width="49%" alt="Core system">
+</p>
+<p align="center">
+<img src="./p3.svg" width="49%" alt="Intelligence">
+<img src="./p4.svg" width="49%" alt="Automation">
+</p>
+<p align="center"><img src="./p5.svg" width="100%" alt="Current focus: learning, building, exploring"></p>
+ 
+<br>
+ 
+<h2><img src="./h-arsenal.svg" width="100%" alt="◈ WEAPONIZED TECHNOLOGY ARSENAL"></h2>
  
 <table width="100%">
 <tr>
@@ -151,198 +115,121 @@ Codename: RAVEN</p>
  
 <br>
  
-<h2><img src="./assets/h-motion.svg" width="100%" alt="◈ RAVEN SENSOR ARRAY"></h2>
+<h2><img src="./h-motion.svg" width="100%" alt="◈ RAVEN SENSOR ARRAY"></h2>
  
-<p align="center"><img src="./assets/glitch.svg" width="100%" alt="Glitching VEXNARO-X wordmark"></p>
+<p align="center"><img src="./glitch.svg" width="100%" alt="Glitching VEXNARO-X wordmark"></p>
  
 <table width="100%">
 <tr>
 <td width="50%" align="center" valign="top">
 <h3>DIGITAL SCAN</h3>
-<img src="./assets/scan.gif" width="100%" alt="Rotating red radar sweep">
+<img src="./scan.svg" width="100%" alt="Rotating red radar sweep">
 </td>
 <td width="50%" align="center" valign="top">
 <h3>DIGITAL RAIN</h3>
-<img src="./assets/rain.gif" width="100%" alt="Falling red code characters">
+<img src="./rain.svg" width="100%" alt="Falling red code characters">
 </td>
 </tr>
 </table>
  
-<p align="center"><img src="./assets/energy.gif" width="100%" alt="Red energy waves and particles"></p>
+<p align="center"><img src="./energy.svg" width="100%" alt="Red energy waves and particles"></p>
  
 <table width="100%">
 <tr>
 <td width="100%" align="center" valign="top">
 <h3>SYSTEM ACTIVITY</h3>
-<img src="./assets/activity.gif" width="100%" alt="Illustrative terminal animation with equalizer bars">
+<img src="./activity.svg" width="100%" alt="Illustrative terminal animation with equalizer bars">
 </td>
 </tr>
 </table>
  
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=REPLACE_WITH_GITHUB_USERNAME&bg_color=07070a&color=e9e4e6&line=ff1f3d&point=ffffff&area=true&area_color=8e0e22&hide_border=true&custom_title=CONTRIBUTION%20SIGNAL" width="100%" alt="GitHub contribution activity graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vexnaro-X&bg_color=07070a&color=e9e4e6&line=ff1f3d&point=ffffff&area=true&area_color=8e0e22&hide_border=true&custom_title=CONTRIBUTION%20SIGNAL" width="100%" alt="GitHub contribution activity graph">
 </p>
-<p align="center"><img src="./profile/snake.svg" width="100%" alt="Animated snake travelling across the GitHub contribution grid"></p>
  
  
 <br>
  
-<h2><img src="./assets/h-core.svg" width="100%" alt="◈ THE ENGINEERING CORE"></h2>
+<h2><img src="./h-core.svg" width="100%" alt="◈ THE ENGINEERING CORE"></h2>
  
-<p align="center"><img src="./assets/blueprint.svg" width="100%" alt="Full stack architecture from user interface through application, data and integration layers to deployment"></p>
- 
- 
-<br>
- 
-<h2><img src="./assets/h-intel.svg" width="100%" alt="◈ RAVEN INTELLIGENCE DIVISION"></h2>
- 
-<p align="center"><img src="./assets/neural.svg" width="100%" alt="Neural network with signals travelling between red nodes"></p>
- 
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-<h3>MODULE 01 · GENERATIVE AI</h3>
-<p>LLMs<br>Prompt Engineering<br>API Integration</p>
-<img src="https://img.shields.io/badge/EXPLORING-8E0E22?style=for-the-badge&labelColor=07070A" alt="EXPLORING">
-</td>
-<td width="50%" align="center" valign="top">
-<h3>MODULE 02 · RETRIEVAL INTELLIGENCE</h3>
-<p>RAG<br>Embeddings<br>Vector Search</p>
-<img src="https://img.shields.io/badge/EXPLORING-8E0E22?style=for-the-badge&labelColor=07070A" alt="EXPLORING">
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<h3>MODULE 03 · AGENTIC SYSTEMS</h3>
-<p>AI Agents<br>Tool Calling<br>Workflow Orchestration</p>
-<img src="https://img.shields.io/badge/EXPLORING-8E0E22?style=for-the-badge&labelColor=07070A" alt="EXPLORING">
-</td>
-<td width="50%" align="center" valign="top">
-<h3>MODULE 04 · AUTOMATION</h3>
-<p>n8n<br>Webhooks<br>Intelligent Workflows</p>
-<img src="https://img.shields.io/badge/EXPLORING-8E0E22?style=for-the-badge&labelColor=07070A" alt="EXPLORING">
-</td>
-</tr>
-<tr>
-<td width="100%" align="center" valign="top" colspan="2">
-<h3>MODULE 05 · AI ECOSYSTEM</h3>
-<img src="https://img.shields.io/badge/OpenAI-8E0E22?style=for-the-badge&labelColor=07070A" alt="OpenAI">
-<img src="https://img.shields.io/badge/Hugging_Face-8E0E22?style=for-the-badge&labelColor=07070A&logo=huggingface&logoColor=white" alt="Hugging Face">
-<img src="https://img.shields.io/badge/LangChain-8E0E22?style=for-the-badge&labelColor=07070A&logo=langchain&logoColor=white" alt="LangChain">
-<img src="https://img.shields.io/badge/Ollama-8E0E22?style=for-the-badge&labelColor=07070A&logo=ollama&logoColor=white" alt="Ollama">
-</td>
-</tr>
-</table>
+<p align="center"><img src="./blueprint.svg" width="100%" alt="Full stack architecture from user interface through application, data and integration layers to deployment"></p>
  
  
 <br>
  
-<h2><img src="./assets/h-files.svg" width="100%" alt="◈ RESTRICTED DEVELOPMENT FILES"></h2>
+<h2><img src="./h-intel.svg" width="100%" alt="◈ RAVEN INTELLIGENCE DIVISION"></h2>
  
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-<h3>▣ FILE RVN-001</h3>
-<p><code>CLASSIFICATION: PENDING DECLASSIFICATION</code></p>
-<p align="left"><b>PROJECT ID</b> · RVN-001<br>
-<b>PROJECT NAME</b> · <code>REPLACE_WITH_PROJECT_1_NAME</code><br>
-<b>OVERVIEW</b> · <code>REPLACE_WITH_PROJECT_1_OVERVIEW</code><br>
-<b>TECH STACK</b> · <code>REPLACE_WITH_PROJECT_1_STACK</code></p>
-<p><a href="REPLACE_WITH_PROJECT_1_REPO_URL"><img src="https://img.shields.io/badge/SOURCE_CODE-8E0E22?style=for-the-badge&logo=github&logoColor=white" alt="Source code for project 1"></a>
-<a href="REPLACE_WITH_PROJECT_1_DEMO_URL"><img src="https://img.shields.io/badge/LIVE_DEMO-07070A?style=for-the-badge" alt="Live demo for project 1"></a></p>
-</td>
-<td width="50%" align="center" valign="top">
-<h3>▣ FILE RVN-002</h3>
-<p><code>CLASSIFICATION: PENDING DECLASSIFICATION</code></p>
-<p align="left"><b>PROJECT ID</b> · RVN-002<br>
-<b>PROJECT NAME</b> · <code>REPLACE_WITH_PROJECT_2_NAME</code><br>
-<b>OVERVIEW</b> · <code>REPLACE_WITH_PROJECT_2_OVERVIEW</code><br>
-<b>TECH STACK</b> · <code>REPLACE_WITH_PROJECT_2_STACK</code></p>
-<p><a href="REPLACE_WITH_PROJECT_2_REPO_URL"><img src="https://img.shields.io/badge/SOURCE_CODE-8E0E22?style=for-the-badge&logo=github&logoColor=white" alt="Source code for project 2"></a>
-<a href="REPLACE_WITH_PROJECT_2_DEMO_URL"><img src="https://img.shields.io/badge/LIVE_DEMO-07070A?style=for-the-badge" alt="Live demo for project 2"></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<h3>▣ FILE RVN-003</h3>
-<p><code>CLASSIFICATION: PENDING DECLASSIFICATION</code></p>
-<p align="left"><b>PROJECT ID</b> · RVN-003<br>
-<b>PROJECT NAME</b> · <code>REPLACE_WITH_PROJECT_3_NAME</code><br>
-<b>OVERVIEW</b> · <code>REPLACE_WITH_PROJECT_3_OVERVIEW</code><br>
-<b>TECH STACK</b> · <code>REPLACE_WITH_PROJECT_3_STACK</code></p>
-<p><a href="REPLACE_WITH_PROJECT_3_REPO_URL"><img src="https://img.shields.io/badge/SOURCE_CODE-8E0E22?style=for-the-badge&logo=github&logoColor=white" alt="Source code for project 3"></a>
-<a href="REPLACE_WITH_PROJECT_3_DEMO_URL"><img src="https://img.shields.io/badge/LIVE_DEMO-07070A?style=for-the-badge" alt="Live demo for project 3"></a></p>
-</td>
-<td width="50%" align="center" valign="top">
-<h3>▣ FILE RVN-004</h3>
-<p><code>CLASSIFICATION: PENDING DECLASSIFICATION</code></p>
-<p align="left"><b>PROJECT ID</b> · RVN-004<br>
-<b>PROJECT NAME</b> · <code>REPLACE_WITH_PROJECT_4_NAME</code><br>
-<b>OVERVIEW</b> · <code>REPLACE_WITH_PROJECT_4_OVERVIEW</code><br>
-<b>TECH STACK</b> · <code>REPLACE_WITH_PROJECT_4_STACK</code></p>
-<p><a href="REPLACE_WITH_PROJECT_4_REPO_URL"><img src="https://img.shields.io/badge/SOURCE_CODE-8E0E22?style=for-the-badge&logo=github&logoColor=white" alt="Source code for project 4"></a>
-<a href="REPLACE_WITH_PROJECT_4_DEMO_URL"><img src="https://img.shields.io/badge/LIVE_DEMO-07070A?style=for-the-badge" alt="Live demo for project 4"></a></p>
-</td>
-</tr>
-</table>
+<p align="center"><img src="./neural.svg" width="100%" alt="Neural network with signals travelling between red nodes"></p>
+ 
+<p align="center">
+<img src="./m1.svg" width="49%" alt="Generative AI">
+<img src="./m2.svg" width="49%" alt="Retrieval">
+</p>
+<p align="center">
+<img src="./m3.svg" width="49%" alt="Agentic systems">
+<img src="./m4.svg" width="49%" alt="Automation">
+</p>
+<p align="center"><img src="./m5.svg" width="100%" alt="AI ecosystem being explored"></p>
  
  
 <br>
  
-<h2><img src="./assets/h-matrix.svg" width="100%" alt="◈ DEVELOPER PERFORMANCE MATRIX"></h2>
+<h2><img src="./h-files.svg" width="100%" alt="◈ RESTRICTED DEVELOPMENT FILES"></h2>
+<p align="center"><a href="https://github.com/vexnaro-X?tab=repositories"><img src="./projects.svg" width="100%" alt="Open the repository archive"></a></p>
+ 
+<br>
+ 
+<h2><img src="./h-matrix.svg" width="100%" alt="◈ DEVELOPER PERFORMANCE MATRIX"></h2>
  
 <table width="100%">
 <tr>
 <td width="50%" align="center" valign="top">
 <h3>GITHUB STATS</h3>
-<img src="./profile/stats.svg" width="100%" alt="GitHub statistics card">
+<img src="https://github-stats-extended.vercel.app/api?username=vexnaro-X&show_icons=true&hide_border=true&bg_color=07070a&title_color=ff1f3d&icon_color=ff1f3d&text_color=e9e4e6" width="100%" alt="GitHub statistics card">
 </td>
 <td width="50%" align="center" valign="top">
 <h3>LANGUAGE DISTRIBUTION</h3>
-<img src="./profile/top-langs.svg" width="100%" alt="Most used languages card">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vexnaro-X&layout=compact&hide_border=true&bg_color=07070a&title_color=ff1f3d&text_color=e9e4e6" width="100%" alt="Most used languages card">
 </td>
 </tr>
 <tr>
 <td width="100%" align="center" valign="top" colspan="2">
 <h3>CONTRIBUTION STREAK</h3>
-<img src="https://streak-stats.demolab.com?user=REPLACE_WITH_GITHUB_USERNAME&background=07070A&ring=FF1F3D&fire=FF1F3D&currStreakLabel=FF1F3D&sideLabels=E9E4E6&currStreakNum=E9E4E6&sideNums=E9E4E6&dates=A8979E&hide_border=true" width="100%" alt="GitHub contribution streak">
+<img src="https://streak-stats.demolab.com?user=vexnaro-X&background=07070A&ring=FF1F3D&fire=FF1F3D&currStreakLabel=FF1F3D&sideLabels=E9E4E6&currStreakNum=E9E4E6&sideNums=E9E4E6&dates=A8979E&hide_border=true" width="100%" alt="GitHub contribution streak">
 </td>
 </tr>
 <tr>
 <td width="100%" align="center" valign="top" colspan="2">
 <h3>CONTRIBUTION CALENDAR</h3>
-<img src="https://ghchart.rshah.org/FF1F3D/REPLACE_WITH_GITHUB_USERNAME" width="100%" alt="GitHub contribution calendar">
+<img src="https://ghchart.rshah.org/FF1F3D/vexnaro-X" width="100%" alt="GitHub contribution calendar">
 </td>
 </tr>
 </table>
  
-<p align="center"><img src="https://komarev.com/ghpvc/?username=REPLACE_WITH_GITHUB_USERNAME&label=PROFILE+VIEWS&color=8E0E22&style=for-the-badge" alt="Profile view counter"></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=vexnaro-X&label=PROFILE+VIEWS&color=8E0E22&style=for-the-badge" alt="Profile view counter"></p>
  
  
 <br>
  
-<h2><img src="./assets/h-terminal.svg" width="100%" alt="◈ THE RAVEN TERMINAL"></h2>
+<h2><img src="./h-terminal.svg" width="100%" alt="◈ THE RAVEN TERMINAL"></h2>
  
-<p align="center"><img src="./assets/whoami.svg" width="100%" alt="Terminal session: whoami VEXNARO-X, core identity full stack plus AI, learn build evolve, the mission continues"></p>
+<p align="center"><img src="./whoami.svg" width="100%" alt="Terminal session: whoami VEXNARO-X, core identity full stack plus AI, learn build evolve, the mission continues"></p>
  
  
 <br>
  
-<h2><img src="./assets/h-connect.svg" width="100%" alt="◈ ESTABLISH CONNECTION"></h2>
+<h2><img src="./h-connect.svg" width="100%" alt="◈ ESTABLISH CONNECTION"></h2>
  
 <p align="center">
-<a href="https://github.com/REPLACE_WITH_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GITHUB-8E0E22?style=for-the-badge&logo=github&logoColor=white&labelColor=07070A" alt="Connect on Github"></a>
-<a href="REPLACE_WITH_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-8E0E22?style=for-the-badge&labelColor=07070A" alt="Connect on Linkedin"></a>
-<a href="REPLACE_WITH_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-8E0E22?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=07070A" alt="Connect on Portfolio"></a>
-<a href="mailto:REPLACE_WITH_EMAIL_ADDRESS"><img src="https://img.shields.io/badge/EMAIL-8E0E22?style=for-the-badge&logo=gmail&logoColor=white&labelColor=07070A" alt="Connect on Email"></a>
+<a href="https://github.com/vexnaro-X"><img src="https://img.shields.io/badge/GITHUB-8E0E22?style=for-the-badge&logo=github&logoColor=white&labelColor=07070A" alt="Connect on Github"></a>
 </p>
  
  
 <br>
  
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="Red energy divider"></p>
-<p align="center"><img src="./assets/flight.gif" width="100%" alt="Mechanical raven beating its wings before a red halo"></p>
+<p align="center"><img src="./divider.svg" width="100%" alt="Red energy divider"></p>
+<p align="center"><img src="./flight.svg" width="100%" alt="Mechanical raven beating its wings before a red halo"></p>
 <h3 align="center">“WHILE OTHERS WATCH THE FUTURE,<br>I BUILD IT.”</h3>
 <p align="center"><b>VEXNARO-X</b><br><sub>RAVEN OS // END OF TRANSMISSION</sub></p>
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="Closing red energy divider"></p>
+<p align="center"><img src="./divider.svg" width="100%" alt="Closing red energy divider"></p>
  
